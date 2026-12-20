@@ -67,5 +67,11 @@
     "digest": "sha256:6d9db54eb3dd4c539ec7fa6791c1b31e1b2a043a29127a4ab0ca46baed57c214",
     "rc": false,
     "kind_version": "v0.33.0"
+  },
+  "v1.38.0": {
+    "tag": "v1.38.0",
+    "digest": "sha256:2d8ca253295dcfd3d1615522d5bac7442f44e9f20f58845a65182dbacf77c7e4",
+    "rc": false,
+    "kind_version": "v0.33.0"
   }
 }
